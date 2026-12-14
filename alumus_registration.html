@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alumnus Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        nav { background-color: #8b1a1a; }
+        nav a:hover { color: #8b1a1a; }
+        nav a.active { color: #8b1a1a; }
+        h2 { color: #8b1a1a; }
+        fieldset { border: 2px solid #8b1a1a; }
+        legend { color: #8b1a1a; }
+        footer { background-color: #8b1a1a; color: white; }
+         .container { background-color: #e3ecf7; }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <img src="img/st-thomas-aquinas-senior-high-cantoments.png" alt="School Badge" class="badge">
+        <h1>ST THOMAS AQUINAS SHS Alumni Registration Form</h1>
+        <p>Register as a member of your Alma Mater</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Myself</a></li>
+            <li><a href="fav_food.html">Favourite Food</a></li>
+            <li><a href="my_social_life.html">Social Life</a></li>
+            <li><a href="timetable.html">Timetable</a></li>
+            <li><a href="alumus_registration.html" class="active">Alumni Registration</a></li>
+        </ul>
+    </nav>
+
+    <aside>
+        <h3>Quick Info</h3>
+        <p><b>Name:</b> Poavri Paul Awetsuge</p>
+        <p><b>School:</b> UPSA</p>
+        <p><b>Level:</b> 200</p>
+    </aside>
+
+    <main>
+
+<form>
+
+    <!-- SECTION 1: PERSONAL DETAILS -->
+    <fieldset>
+        <legend><b>Personal Details</b></legend>
+
+        <label for="surname">Surname:</label>
+        <input type="text" id="surname" name="surname" required><br><br>
+
+        <label for="othernames">Other Names:</label>
+        <input type="text" id="othernames" name="othernames" required><br><br>
+
+        <label for="nickname">Nick Name (SHS):</label>
+        <input type="text" id="nickname" name="nickname"><br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <label for="photo">Upload Photo:</label>
+        <input type="file" id="photo" name="photo" accept="image/*">
+    </fieldset>
+    <br>
+
+    <!-- SECTION 2: CONTACT DETAILS -->
+    <fieldset>
+        <legend><b>Contact Details</b></legend>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="address">Current Address:</label><br>
+        <textarea id="address" name="address" rows="3" cols="40"></textarea><br><br>
+
+        <label for="occupation">Current Occupation / Institution:</label>
+        <input type="text" id="occupation" name="occupation">
+    </fieldset>
+    <br>
+
+    <!-- SECTION 3: BASIC SCHOOL -->
+    <fieldset>
+        <legend><b>Basic School Details</b></legend>
+
+        <label for="basic">Former School Attended (Basic School):</label>
+        <input type="text" id="basic" name="basic" required><br><br>
+
+        <label for="region">Region of Basic School:</label>
+        <select id="region" name="region" required>
+            <option value="">-- Select Region --</option>
+            <option>Ahafo</option>
+            <option>Ashanti</option>
+            <option>Bono</option>
+            <option>Bono East</option>
+            <option>Central</option>
+            <option>Eastern</option>
+            <option>Greater Accra</option>
+            <option>North East</option>
+            <option>Northern</option>
+            <option>Oti</option>
+            <option>Savannah</option>
+            <option>Upper East</option>
+            <option>Upper West</option>
+            <option>Volta</option>
+            <option>Western</option>
+            <option>Western North</option>
+        </select>
+    </fieldset>
+    <br>
+
+    <!-- SECTION 4: SHS DETAILS -->
+    <fieldset>
+        <legend><b>Senior High School Details</b></legend>
+
+        <label for="house">House:</label>
+        <input type="text" id="house" name="house" required><br><br>
+
+        <label for="dorm">Dorm:</label>
+        <input type="text" id="dorm" name="dorm" required><br><br>
+
+        <label for="program">Program Offered:</label>
+        <select id="program" name="program" required>
+            <option value="">-- Select Program --</option>
+            <option>General Science</option>
+            <option>General Arts</option>
+            <option>Business</option>
+            <option>Visual Arts</option>
+            <option>Home Economics</option>
+            <option>Agricultural Science</option>
+        </select><br><br>
+
+        <label for="entered">Date Entered:</label>
+        <input type="date" id="entered" name="entered" required><br><br>
+
+        <label for="completed">Date Completed:</label>
+        <input type="date" id="completed" name="completed" required><br><br>
+
+        <label for="class">Class / Year Group:</label>
+        <input type="text" id="class" name="class"><br><br>
+
+        <label for="position">Position Held (if any):</label>
+        <input type="text" id="position" name="position"><br><br>
+
+        <label>Clubs and Activities:</label><br>
+        <input type="checkbox" id="sports" name="activities" value="Sports">
+        <label for="sports">Sports</label>
+        <input type="checkbox" id="cadet" name="activities" value="Cadet">
+        <label for="cadet">Cadet</label>
+        <input type="checkbox" id="debate" name="activities" value="Debate">
+        <label for="debate">Debate</label>
+        <input type="checkbox" id="choir" name="activities" value="Choir">
+        <label for="choir">Choir</label>
+        <input type="checkbox" id="science" name="activities" value="Science Club">
+        <label for="science">Science Club</label>
+    </fieldset>
+    <br>
+
+    <!-- SECTION 5: MESSAGE -->
+    <fieldset>
+        <legend><b>Additional Information</b></legend>
+
+        <label for="memory">Your Best Memory of the School:</label><br>
+        <textarea id="memory" name="memory" rows="4" cols="50"></textarea><br><br>
+
+        <input type="checkbox" id="agree" name="agree" required>
+        <label for="agree">I confirm that the information above is correct.</label>
+    </fieldset>
+    <br>
+
+    <p align="center">
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+    </p>
+
+</form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Poavri Paul Awetsuge</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
